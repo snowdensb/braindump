@@ -23,5 +23,5 @@ ForgeryPy3==0.3.1
 psycopg2==2.6.2
 sqlalchemy_searchable==0.10.2
 gunicorn==19.6.0
-markdown==2.6.7
+markdown==3.11.5
 python-slugify==1.2.1
